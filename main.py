@@ -2,18 +2,18 @@
 
 Rules of the bounty, as implemented here:
 - exactly one line of text, with no title and no surrounding quotes;
-- the line is a complete recipe: broth, noodles, then toppings;
+- the line is a complete recipe: broth, tare, noodles, then toppings;
 - the grader reads /output/entry.txt, so that path is the only output.
 """
 
 from pathlib import Path
 
 # The recipe itself, split across source lines only for readability.
-# Joined, it is a single 157-character line.
+# Joined, it is a single 194-character line.
 LINE = (
-    "Ladle scalding, rich pork dashi broth over springy alkaline "
-    "noodles, then top with seared chashu belly, jammy soft-boiled "
-    "egg, scallions, and a tear of nori."
+    "Pour 400ml ginger-simmered pork broth over soy-sesame tare in a "
+    "warmed bowl, add alkaline noodles boiled 90 seconds, seared chashu, "
+    "a 6-minute egg, scallions, and corn charred in the chashu fat."
 )
 
 OUTPUT_PATH = Path("/output/entry.txt")
