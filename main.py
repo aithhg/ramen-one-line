@@ -9,7 +9,7 @@ Rules of the bounty, as implemented here:
 from pathlib import Path
 
 # The recipe itself, split across source lines only for readability.
-# Joined, it is a single 194-character line.
+# Joined, it is a single 194-character line: broth, tare, noodles, toppings.
 LINE = (
     "Pour 400ml ginger-simmered pork broth over soy-sesame tare in a "
     "warmed bowl, add alkaline noodles boiled 90 seconds, seared chashu, "
@@ -21,6 +21,7 @@ OUTPUT_PATH = Path("/output/entry.txt")
 
 def write_entry() -> Path:
     """Write LINE to the grader's output path and return that path."""
+    assert len(LINE) == 194 and "\n" not in LINE
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT_PATH.write_text(LINE, encoding="utf-8")
     return OUTPUT_PATH
